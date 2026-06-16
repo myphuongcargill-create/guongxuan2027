@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GƯƠNG XUÂN — Xưởng Lịch Tết 2027. Lịch gỗ tráng gương cao cấp cá nhân hóa thương hiệu cho doanh nghiệp, nhà phân phối. Thử tên cửa hàng lên lịch ngay.">
+  <meta property="og:title" content="GƯƠNG XUÂN | Xưởng Lịch Tết 2027 — Cá Nhân Hóa Thương Hiệu">
+  <meta property="og:description" content="Thử tên cửa hàng lên lịch Tết 2027 chỉ trong vài giây. Báo giá sỉ qua Zalo.">
+  <title>GƯƠNG XUÂN | Xưởng Lịch Tết 2027 — Lịch Gỗ Tráng Gương Cao Cấp</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ruby: #b81d24;
+      --ruby-dark: #8a1519;
+      --gold: #d4af37;
+      --gold-light: #f0d78c;
+      --gold-dark: #a8892a;
+      --cream: #fcf9f2;
+      --cream-dark: #f5efe0;
+      --text: #2b2b2b;
+      --text-muted: #6b5c52;
+      --shadow: 0 8px 32px rgba(43,43,43,0.08);
+      --shadow-gold: 0 4px 24px rgba(212,175,55,0.28);
+      --radius: 16px;
+      --ease: 0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Be Vietnam Pro', sans-serif;
+      --font-calligraphy: 'Great Vibes', cursive;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:110px}
+    body{font-family:var(--font-body);background:var(--cream);color:var(--text);overflow-x:hidden;line-height:1.65}
+    ::-webkit-scrollbar{width:6px}
+    ::-webkit-scrollbar-track{background:var(--cream-dark)}
+    ::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px}
+    h1,h2,h3,h4,h5{font-family:var(--font-display);font-weight:700;line-height:1.25}
+    a{text-decoration:none}
+    img{max-width:100%;display:block}
+
+    /* Particles */
+    .particles{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+    .particle{position:absolute;width:4px;height:4px;background:var(--gold);border-radius:50%;opacity:0;animation:floatParticle 12s infinite ease-in-out}
+    @keyframes floatParticle{
+      0%{opacity:0;transform:translateY(100vh) scale(0)}
+      10%{opacity:0.6}
+      90%{opacity:0.3}
+      100%{opacity:0;transform:translateY(-10vh) scale(1)}
+    }
+
+    /* Top bar */
+    .topbar{background:linear-gradient(90deg,var(--ruby-dark),var(--ruby));color:#fff;font-size:0.75rem;padding:7px 0;position:relative;z-index:1031}
+    .topbar a{color:rgba(255,255,255,0.92);transition:color var(--ease)}
+    .topbar a:hover{color:var(--gold-light)}
+    .topbar-item{display:inline-flex;align-items:center;gap:6px}
+
+    /* Navbar */
+    .navbar-gx{background:rgba(252,249,242,0.94);backdrop-filter:blur(18px);border-bottom:1px solid rgba(212,175,55,0.35);padding:0.5rem 0;transition:var(--ease);z-index:1030}
+    .navbar-gx.scrolled{box-shadow:var(--shadow);padding:0.35rem 0}
+    .brand-main{font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:var(--ruby);letter-spacing:0.06em;line-height:1.1}
+    .brand-sub{font-size:0.62rem;font-weight:600;letter-spacing:0.18em;color:var(--gold-dark);text-transform:uppercase}
+    .nav-link-gx{font-size:0.82rem;font-weight:500;color:var(--text)!important;padding:0.5rem 0.85rem!important;position:relative;transition:color var(--ease)}
+    .nav-link-gx::after{content:'';position:absolute;bottom:0;left:50%;width:0;height:2px;background:var(--gold);transition:var(--ease);transform:translateX(-50%)}
+    .nav-link-gx:hover{color:var(--ruby)!important}
+    .nav-link-gx:hover::after{width:70%}
+    .btn-gold{background:linear-gradient(135deg,var(--gold-light),var(--gold),var(--gold-dark));color:#fff!important;border:none;padding:10px 22px;border-radius:50px;font-weight:700;font-size:0.82rem;letter-spacing:0.04em;box-shadow:var(--shadow-gold);transition:var(--ease);display:inline-flex;align-items:center;gap:8px}
+    .btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(212,175,55,0.45);color:#fff}
+    .btn-ruby{background:linear-gradient(135deg,var(--ruby),var(--ruby-dark));color:#fff!important;border:2px solid var(--gold);padding:12px 26px;border-radius:50px;font-weight:600;font-size:0.88rem;transition:var(--ease);display:inline-flex;align-items:center;gap:8px}
+    .btn-ruby:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(184,29,36,0.35);color:#fff}
+    .btn-outline-gold{border:1.5px solid var(--gold);color:var(--gold-dark)!important;background:transparent;padding:8px 18px;border-radius:50px;font-size:0.78rem;font-weight:600;transition:var(--ease)}
+    .btn-outline-gold:hover{background:rgba(212,175,55,0.12);color:var(--ruby)!important}
+
+    /* Section titles */
+    .section-title{font-size:clamp(1.6rem,3.5vw,2.5rem);color:var(--ruby);margin-bottom:0.5rem}
+    .section-sub{color:var(--text-muted);font-size:0.95rem;max-width:620px;margin:0 auto}
+    .gold-divider{display:flex;align-items:center;justify-content:center;gap:14px;margin:1.5rem 0}
+    .gold-divider::before,.gold-divider::after{content:'';flex:1;max-width:100px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    .gold-divider span{color:var(--gold);font-size:1.1rem}
+
+    /* Hero */
+    .hero{position:relative;padding:130px 0 80px;min-height:100vh;display:flex;align-items:center;overflow:hidden}
+    .hero-bg{position:absolute;inset:0;background:
+      radial-gradient(ellipse at 15% 40%,rgba(184,29,36,0.07) 0%,transparent 55%),
+      radial-gradient(ellipse at 85% 15%,rgba(212,175,55,0.1) 0%,transparent 50%),
+      var(--cream);z-index:0}
+    .hero-deco{position:absolute;pointer-events:none;z-index:0;opacity:0.12}
+    .hero-deco.mai{top:8%;right:5%;width:120px}
+    .hero-deco.dao{bottom:12%;left:3%;width:100px}
+    .hero-deco.lion{bottom:5%;right:8%;width:140px;opacity:0.08}
+    .cloud-motif{position:absolute;top:20%;left:50%;transform:translateX(-50%);width:min(600px,90vw);opacity:0.04;pointer-events:none}
+    .hero-content{position:relative;z-index:1}
+    .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(184,29,36,0.08);border:1px solid rgba(184,29,36,0.2);color:var(--ruby);padding:6px 16px;border-radius:50px;font-size:0.72rem;font-weight:600;letter-spacing:0.06em;margin-bottom:1.2rem}
+    .hero h1{font-size:clamp(1.5rem,3.8vw,2.6rem);color:var(--text);margin-bottom:1rem}
+    .hero h1 em{font-style:normal;color:var(--ruby)}
+    .hero-lead{color:var(--text-muted);font-size:clamp(0.9rem,1.6vw,1.05rem);margin-bottom:1.5rem}
+
+    /* Preview form */
+    .preview-form{background:#fff;border:1px solid rgba(212,175,55,0.4);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow),var(--shadow-gold)}
+    .preview-form h3{font-size:1.15rem;color:var(--ruby);margin-bottom:1rem;display:flex;align-items:center;gap:8px}
+    .form-label-gx{font-size:0.72rem;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:5px}
+    .form-control-gx{width:100%;border:1px solid rgba(212,175,55,0.35);border-radius:10px;padding:10px 14px;font-size:0.88rem;background:rgba(252,249,242,0.5);transition:var(--ease)}
+    .form-control-gx:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,0.15)}
+    .option-group{display:flex;flex-wrap:wrap;gap:8px}
+    .option-btn{padding:8px 14px;border:1px solid rgba(212,175,55,0.35);border-radius:50px;background:#fff;font-size:0.76rem;font-weight:600;cursor:pointer;transition:var(--ease);color:var(--text)}
+    .option-btn:hover{border-color:var(--gold);background:rgba(212,175,55,0.08)}
+    .option-btn.active{background:linear-gradient(135deg,var(--ruby),var(--ruby-dark));color:#fff;border-color:var(--ruby);box-shadow:0 4px 16px rgba(184,29,36,0.25)}
+
+    /* Hero calendar preview */
+    .hero-preview-wrap{position:relative;max-width:420px;margin:0 auto}
+    .hero-calendar{position:relative;border-radius:var(--radius);overflow:hidden;border:3px solid var(--gold);box-shadow:var(--shadow-gold),var(--shadow);aspect-ratio:3/4;background:#1a1a1a}
+    .hero-calendar img{width:100%;height:100%;object-fit:cover}
+    .calendar-shine{position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,0.25) 0%,transparent 35%,transparent 65%,rgba(255,255,255,0.08) 100%);pointer-events:none;z-index:2}
+    .calendar-frame{position:absolute;inset:8px;border:1px solid rgba(212,175,55,0.3);border-radius:8px;pointer-events:none;z-index:2}
+    .preview-overlay{position:absolute;bottom:6%;left:50%;transform:translateX(-50%);width:88%;text-align:center;z-index:4;pointer-events:none;transition:opacity 0.3s}
+    .preview-overlay.empty{opacity:0}
+    .preview-overlay .ov-name{font-weight:700;line-height:1.25;letter-spacing:0.02em;text-shadow:0 1px 4px rgba(0,0,0,0.5)}
+    .preview-overlay .ov-addr,.preview-overlay .ov-phone{font-size:0.72em;font-weight:500;margin-top:3px;text-shadow:0 1px 3px rgba(0,0,0,0.45)}
+    .preview-overlay.font-luxury .ov-name,.preview-overlay.font-luxury .ov-addr,.preview-overlay.font-luxury .ov-phone{font-family:var(--font-display)}
+    .preview-overlay.font-modern .ov-name,.preview-overlay.font-modern .ov-addr,.preview-overlay.font-modern .ov-phone{font-family:var(--font-body)}
+    .preview-overlay.font-calligraphy .ov-name{font-family:var(--font-calligraphy);font-size:1.15em}
+    .preview-overlay.font-calligraphy .ov-addr,.preview-overlay.font-calligraphy .ov-phone{font-family:var(--font-body)}
+    .preview-overlay.ink-gold .ov-name,.preview-overlay.ink-gold .ov-addr,.preview-overlay.ink-gold .ov-phone{
+      background:linear-gradient(135deg,#f5e6a8,#d4af37 30%,#fff8dc 50%,#d4af37 70%,#a8892a);
+      -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.5))
+    }
+    .preview-overlay.ink-silver .ov-name,.preview-overlay.ink-silver .ov-addr,.preview-overlay.ink-silver .ov-phone{
+      background:linear-gradient(135deg,#fff,#e0e0e0 40%,#c0c0c0 50%,#e8e8e8 60%,#fff);
+      -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.55))
+    }
+    .preview-overlay.ink-ruby .ov-name,.preview-overlay.ink-ruby .ov-addr,.preview-overlay.ink-ruby .ov-phone{
+      background:linear-gradient(135deg,#ff6b6b,#b81d24 40%,#ff4444 50%,#b81d24 60%,#8a1519);
+      -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.5))
+    }
+    .preview-overlay .ov-name{font-size:clamp(0.7rem,2.8vw,1rem)}
+    .product-img-wrap .preview-overlay .ov-name{font-size:clamp(0.42rem,2.2vw,0.62rem)}
+    .product-img-wrap .preview-overlay .ov-addr,.product-img-wrap .preview-overlay .ov-phone{font-size:clamp(0.36rem,1.8vw,0.52rem)}
+    .hero-preview-label{text-align:center;margin-top:14px;font-size:0.78rem;color:var(--text-muted);font-style:italic}
+
+    /* Industry cards */
+    .industry-section{padding:70px 0;background:var(--cream-dark)}
+    .industry-card{background:#fff;border:1px solid rgba(212,175,55,0.3);border-radius:var(--radius);padding:22px 16px;text-align:center;cursor:pointer;transition:var(--ease);height:100%}
+    .industry-card:hover,.industry-card.active{transform:translateY(-5px);border-color:var(--gold);box-shadow:var(--shadow-gold),var(--shadow)}
+    .industry-card.active{background:linear-gradient(135deg,rgba(184,29,36,0.04),rgba(212,175,55,0.08));border-color:var(--ruby)}
+    .industry-icon{width:52px;height:52px;margin:0 auto 12px;background:linear-gradient(135deg,var(--gold-light),var(--gold));border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem}
+    .industry-card h4{font-size:0.82rem;color:var(--text);margin:0;font-family:var(--font-body);font-weight:600}
+
+    /* Filters */
+    .filter-bar{background:#fff;border:1px solid rgba(212,175,55,0.3);border-radius:var(--radius);padding:20px;margin-bottom:28px;box-shadow:var(--shadow)}
+    .filter-label{font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-muted);margin-bottom:8px}
+    .filter-btn{padding:7px 14px;border:1px solid rgba(212,175,55,0.35);border-radius:50px;background:var(--cream);font-size:0.74rem;font-weight:500;cursor:pointer;transition:var(--ease);margin:2px;color:var(--text)}
+    .filter-btn:hover{border-color:var(--gold)}
+    .filter-btn.active{background:var(--ruby);color:#fff;border-color:var(--ruby)}
+
+    /* Products */
+    .showroom-section{padding:60px 0 80px}
+    .product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    @media(min-width:768px){.product-grid{gap:22px}}
+    @media(min-width:992px){.product-grid{grid-template-columns:repeat(3,1fr)}}
+    @media(min-width:1200px){.product-grid{grid-template-columns:repeat(4,1fr)}}
+    .product-card{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid rgba(212,175,55,0.3);box-shadow:var(--shadow);transition:var(--ease);opacity:1;transform:scale(1)}
+    .product-card.filtering{opacity:0;transform:scale(0.95)}
+    .product-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-gold),var(--shadow);border-color:var(--gold)}
+    .product-img-wrap{position:relative;aspect-ratio:3/4;overflow:hidden}
+    .product-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s}
+    .product-card:hover .product-img-wrap img{transform:scale(1.04)}
+    .mirror-shine{position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,0.45) 48%,rgba(255,255,255,0.6) 50%,rgba(255,255,255,0.45) 52%,transparent 60%);transform:translateX(-100%);transition:transform 0.7s;pointer-events:none;z-index:3}
+    .product-card:hover .mirror-shine{transform:translateX(100%)}
+    .size-tag{position:absolute;top:10px;right:10px;background:rgba(184,29,36,0.92);color:#fff;font-size:0.62rem;font-weight:700;padding:4px 10px;border-radius:50px;z-index:4}
+    .best-tag{position:absolute;top:10px;left:10px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:#fff;font-size:0.58rem;font-weight:700;padding:4px 10px;border-radius:50px;z-index:4}
+    .product-body{padding:14px}
+    .product-code{font-size:0.65rem;color:var(--gold-dark);font-weight:700;letter-spacing:0.08em}
+    .product-title{font-size:0.95rem;color:var(--ruby);margin:4px 0;font-family:var(--font-display)}
+    .product-desc{font-size:0.74rem;color:var(--text-muted);margin-bottom:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .badge-row{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:12px}
+    .badge-pill{font-size:0.58rem;padding:3px 8px;border-radius:50px;background:rgba(212,175,55,0.12);color:var(--gold-dark);border:1px solid rgba(212,175,55,0.25);font-weight:500}
+    .badge-industry{background:rgba(184,29,36,0.08);color:var(--ruby);border-color:rgba(184,29,36,0.2)}
+    .product-actions{display:flex;flex-direction:column;gap:8px}
+    .product-actions .btn{font-size:0.72rem;padding:8px 12px;border-radius:50px;font-weight:600}
+    .btn-try{background:transparent;border:1.5px solid var(--gold);color:var(--gold-dark)}
+    .btn-try:hover{background:rgba(212,175,55,0.1);color:var(--ruby)}
+    .btn-zalo{background:#0068ff;color:#fff!important;border:none}
+    .btn-zalo:hover{background:#0055d4;color:#fff}
+    .no-results{text-align:center;padding:50px 20px;display:none}
+    .no-results.show{display:block}
+
+    /* Case study */
+    .case-section{padding:80px 0;background:linear-gradient(135deg,var(--ruby),var(--ruby-dark));color:#fff;position:relative;overflow:hidden}
+    .case-section::before{content:'春';position:absolute;font-size:220px;opacity:0.04;top:50%;left:50%;transform:translate(-50%,-50%);font-family:var(--font-display)}
+    .case-section .section-title{color:#fff}
+    .case-section .section-sub{color:rgba(255,255,255,0.8)}
+    .stat-box{text-align:center;padding:20px}
+    .stat-num{font-family:var(--font-display);font-size:clamp(2rem,4vw,2.8rem);font-weight:700;color:var(--gold);line-height:1}
+    .stat-txt{font-size:0.8rem;opacity:0.85;margin-top:6px}
+    .industry-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:30px}
+    .industry-tag{padding:8px 18px;border:1px solid rgba(212,175,55,0.4);border-radius:50px;font-size:0.78rem;background:rgba(255,255,255,0.06)}
+
+    /* Catalog */
+    .catalog-section{padding:80px 0;background:var(--cream-dark)}
+    .catalog-card{background:#fff;border:2px solid rgba(212,175,55,0.35);border-radius:var(--radius);padding:40px 30px;text-align:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+    .catalog-card::before{content:'';position:absolute;top:-50%;right:-50%;width:100%;height:100%;background:radial-gradient(circle,rgba(212,175,55,0.08) 0%,transparent 70%)}
+    .catalog-card h3{color:var(--ruby);font-size:1.6rem;margin-bottom:12px}
+    .catalog-card p{color:var(--text-muted);font-size:0.9rem;margin-bottom:24px}
+    .catalog-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+    /* FAQ */
+    .faq-section{padding:80px 0}
+    .accordion-gx .accordion-item{border:1px solid rgba(212,175,55,0.3);border-radius:12px!important;margin-bottom:10px;overflow:hidden;background:#fff}
+    .accordion-gx .accordion-button{font-family:var(--font-display);font-weight:600;font-size:0.95rem;color:var(--text);background:#fff;box-shadow:none!important;padding:16px 20px}
+    .accordion-gx .accordion-button:not(.collapsed){color:var(--ruby);background:rgba(212,175,55,0.06)}
+    .accordion-gx .accordion-body{font-size:0.86rem;color:var(--text-muted);padding:0 20px 16px}
+
+    /* Footer */
+    .footer{background:linear-gradient(135deg,#1e1e1e,#2b2b2b);color:rgba(255,255,255,0.7);padding:50px 0 24px}
+    .footer h5{color:var(--gold);font-size:1.1rem;margin-bottom:14px}
+    .footer a{color:rgba(255,255,255,0.65);transition:color var(--ease)}
+    .footer a:hover{color:var(--gold)}
+    .footer-brand{font-family:var(--font-display);font-size:1.6rem;color:var(--gold)!important;font-weight:700}
+    .footer-bottom{border-top:1px solid rgba(212,175,55,0.15);margin-top:30px;padding-top:18px;text-align:center;font-size:0.75rem}
+
+    /* Floating Zalo */
+    .float-zalo{position:fixed;bottom:20px;right:16px;z-index:1050;width:58px;height:58px;background:#0068ff;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(0,104,255,0.45);transition:var(--ease);animation:pulseZalo 2.5s infinite}
+    .float-zalo:hover{transform:scale(1.08);color:#fff}
+    .float-zalo svg{width:28px;height:28px;fill:#fff}
+    @keyframes pulseZalo{0%,100%{box-shadow:0 6px 24px rgba(0,104,255,0.45)}50%{box-shadow:0 6px 32px rgba(0,104,255,0.65),0 0 0 8px rgba(0,104,255,0.12)}}
+    .sticky-bar{position:fixed;bottom:0;left:0;right:0;z-index:1045;padding:10px 16px;background:rgba(252,249,242,0.96);backdrop-filter:blur(12px);border-top:1px solid rgba(212,175,55,0.3);transform:translateY(100%);transition:transform 0.4s}
+    .sticky-bar.show{transform:translateY(0)}
+    .sticky-bar .btn-gold{width:100%;justify-content:center}
+
+    /* Animations */
+    .fade-up{opacity:0;transform:translateY(28px);transition:opacity 0.7s,transform 0.7s}
+    .fade-up.visible{opacity:1;transform:translateY(0)}
+
+    @media(max-width:991px){
+      .hero{padding-top:110px;min-height:auto}
+      .float-zalo{bottom:76px}
+    }
+    @media(min-width:992px){
+      .sticky-bar{display:none!important}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Particles -->
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-center justify-content-lg-between align-items-center gap-2 gap-lg-0">
+        <span class="topbar-item">📞 Hotline: <a href="tel:0796537589">0796 537 589</a></span>
+        <span class="topbar-item">💬 <a href="https://zalo.me/0796537589" target="_blank" rel="noopener">Zalo</a></span>
+        <span class="topbar-item">🚚 Giao hàng toàn quốc</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-gx sticky-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand py-0" href="#">
+        <div class="brand-main">GƯƠNG XUÂN</div>
+        <div class="brand-sub">Xưởng Lịch Tết 2027</div>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link nav-link-gx" href="#hero">Trang Chủ</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-gx" href="#nganh">Theo Ngành</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-gx" href="#showroom">Bộ Sưu Tập</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-gx" href="#catalog">Catalog</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-gx" href="#showroom">Báo Giá Sỉ</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-gx" href="#lienhe">Liên Hệ</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn-gold" href="#hero" onclick="document.getElementById('inputCompany').focus();return false;">NHẬN BÁO GIÁ</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <svg class="cloud-motif" viewBox="0 0 400 80" fill="none" aria-hidden="true"><path d="M30 50 Q50 20 80 40 Q100 10 140 35 Q170 15 210 40 Q250 20 290 45 Q330 25 370 50" stroke="#d4af37" stroke-width="2" fill="none"/></svg>
+    <svg class="hero-deco mai" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="30" r="8" fill="#d4af37"/><circle cx="35" cy="45" r="7" fill="#f0d78c"/><circle cx="65" cy="45" r="7" fill="#f0d78c"/><circle cx="50" cy="55" r="6" fill="#d4af37"/><path d="M50 60 Q45 80 50 95 Q55 80 50 60" stroke="#8B4513" stroke-width="3" fill="none"/></svg>
+    <svg class="hero-deco dao" viewBox="0 0 100 100" aria-hidden="true"><circle cx="40" cy="35" r="10" fill="#ffb7c5" opacity="0.8"/><circle cx="60" cy="40" r="9" fill="#ff8fa3" opacity="0.7"/><circle cx="50" cy="50" r="8" fill="#ffc0cb"/><path d="M50 55 Q48 75 50 90 Q52 75 50 55" stroke="#5c4033" stroke-width="2.5" fill="none"/></svg>
+    <svg class="hero-deco lion" viewBox="0 0 120 80" aria-hidden="true"><ellipse cx="60" cy="50" rx="35" ry="25" fill="#d4af37"/><circle cx="45" cy="35" r="12" fill="#d4af37"/><circle cx="75" cy="35" r="12" fill="#d4af37"/><circle cx="42" cy="33" r="3" fill="#2b2b2b"/><circle cx="78" cy="33" r="3" fill="#2b2b2b"/></svg>
+
+    <div class="container hero-content">
+      <div class="text-center mb-4 mb-lg-5 fade-up">
+        <div class="hero-badge">✦ Tết Đinh Mùi 2027 — Lịch Gỗ Tráng Gương Cao Cấp ✦</div>
+        <h1>THỬ TÊN CỬA HÀNG LÊN <em>LỊCH TẾT 2027</em></h1>
+        <p class="hero-lead mx-auto" style="max-width:680px">Xem trước lịch gỗ tráng gương với chính thương hiệu của bạn chỉ trong vài giây.</p>
+      </div>
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-lg-5 fade-up">
+          <div class="preview-form">
+            <h3>✨ Xem Trước In Thương Hiệu</h3>
+            <div class="mb-3">
+              <label class="form-label-gx" for="inputCompany">Tên công ty / cửa hàng</label>
+              <input type="text" class="form-control-gx" id="inputCompany" placeholder="VD: Công Ty TNHH Sơn ABC" maxlength="80">
+            </div>
+            <div class="mb-3">
+              <label class="form-label-gx" for="inputAddress">Địa chỉ</label>
+              <input type="text" class="form-control-gx" id="inputAddress" placeholder="VD: 123 Nguyễn Văn Linh, Q.7, TP.HCM" maxlength="100">
+            </div>
+            <div class="mb-3">
+              <label class="form-label-gx" for="inputPhone">Số điện thoại</label>
+              <input type="text" class="form-control-gx" id="inputPhone" placeholder="VD: 0901 234 567" maxlength="20">
+            </div>
+            <div class="mb-3">
+              <label class="form-label-gx">Màu in</label>
+              <div class="option-group" id="inkOptions">
+                <button type="button" class="option-btn active" data-ink="gold">Nhũ vàng</button>
+                <button type="button" class="option-btn" data-ink="silver">Nhũ bạc</button>
+                <button type="button" class="option-btn" data-ink="ruby">Ruby đỏ</button>
+              </div>
+            </div>
+            <div class="mb-0">
+              <label class="form-label-gx">Kiểu chữ</label>
+              <div class="option-group" id="fontOptions">
+                <button type="button" class="option-btn active" data-font="luxury">Luxury Gold</button>
+                <button type="button" class="option-btn" data-font="modern">Doanh nghiệp hiện đại</button>
+                <button type="button" class="option-btn" data-font="calligraphy">Thư pháp Tết</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7 fade-up">
+          <div class="hero-preview-wrap">
+            <div class="hero-calendar" id="heroCalendar">
+              <img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=700&h=933&fit=crop&q=85" alt="Lịch gỗ tráng gương Tết 2027 preview">
+              <div class="calendar-frame"></div>
+              <div class="calendar-shine"></div>
+              <div class="preview-overlay empty ink-gold font-luxury" id="heroOverlay" data-overlay>
+                <div class="ov-name"></div>
+                <div class="ov-addr"></div>
+                <div class="ov-phone"></div>
+              </div>
+            </div>
+            <p class="hero-preview-label">↑ Xem trước realtime — thông tin in hiển thị ngay trên lịch</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRY FILTER -->
+  <section class="industry-section" id="nganh">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <h2 class="section-title">MẪU THIẾT KẾ RIÊNG THEO NGÀNH</h2>
+        <div class="gold-divider"><span>✦</span></div>
+        <p class="section-sub">Chọn ngành nghề để xem mẫu lịch phù hợp với lĩnh vực kinh doanh của bạn</p>
+      </div>
+      <div class="row g-3" id="industryGrid">
+        <div class="col-6 col-md-4 col-lg-2 fade-up"><div class="industry-card" data-industry="all"><div class="industry-icon">🏢</div><h4>Tất Cả</h4></div></div>
+        <div class="col-6 col-md-4 col-lg-2 fade-up"><div class="industry-card" data-industry="Sơn & Chống Thấm"><div class="industry-icon">🎨</div><h4>Sơn & Chống Thấm</h4></div></div>
+        <div class="col-6 col-md-4 col-lg-2 fade-up"><div class="industry-card" data-industry="VLXD"><div class="industry-icon">🧱</div><h4>VLXD</h4></div></div>
+        <div class="col-6 col-md-4 col-lg-2 fade-up"><div class="industry-card" data-industry="Nông Nghiệp"><div class="industry-icon">🌾</div><h4>Nông Nghiệp</h4></div></div>
+        <div class="col-6 col-md-4 col-lg-2 fade-up"><div class="industry-card" data-industry="Thủy Sản"><div class="industry-icon">🐟</div><h4>Thủy Sản</h4></div></div>
+        <div class="col-6 col-md-4 col-lg-2 fade-up"><div class="industry-card" data-industry="Gas"><div class="industry-icon">⛽</div><h4>Gas</h4></div></div>
+        <div class="col-6 col-md-4 col-lg-2 fade-up"><div class="industry-card" data-industry="Thức Ăn Chăn Nuôi"><div class="industry-icon">🐄</div><h4>Thức Ăn Chăn Nuôi</h4></div></div>
+        <div class="col-6 col-md-4 col-lg-2 fade-up"><div class="industry-card" data-industry="Gạo"><div class="industry-icon">🍚</div><h4>Gạo</h4></div></div>
+        <div class="col-6 col-md-4 col-lg-2 fade-up"><div class="industry-card" data-industry="Phụ Tùng Ô Tô"><div class="industry-icon">🚗</div><h4>Phụ Tùng Ô Tô</h4></div></div>
+        <div class="col-6 col-md-4 col-lg-2 fade-up"><div class="industry-card" data-industry="Nha Khoa"><div class="industry-icon">🦷</div><h4>Nha Khoa</h4></div></div>
+        <div class="col-6 col-md-4 col-lg-2 fade-up"><div class="industry-card" data-industry="Công Ty / Nhà Phân Phối"><div class="industry-icon">📦</div><h4>Công Ty / NPP</h4></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWROOM -->
+  <section class="showroom-section" id="showroom">
+    <div class="container">
+      <div class="text-center mb-4 fade-up">
+        <h2 class="section-title">Digital Showroom 2027</h2>
+        <div class="gold-divider"><span>✦</span></div>
+        <p class="section-sub">Lọc mẫu theo kích thước, chủ đề, ngành nghề — nhấn "Thử tên trên mẫu" để xem thương hiệu của bạn</p>
+      </div>
+
+      <div class="filter-bar fade-up">
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-3">
+            <div class="filter-label">Kích thước</div>
+            <div id="filterSize">
+              <button class="filter-btn active" data-filter="size" data-value="all">Tất cả</button>
+              <button class="filter-btn" data-filter="size" data-value="35x55">35×55</button>
+              <button class="filter-btn" data-filter="size" data-value="40x60">40×60</button>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="filter-label">Chủ đề</div>
+            <div id="filterTheme">
+              <button class="filter-btn active" data-filter="theme" data-value="all">Tất cả</button>
+              <button class="filter-btn" data-filter="theme" data-value="Phúc Lộc Thọ">Phúc Lộc Thọ</button>
+              <button class="filter-btn" data-filter="theme" data-value="Thuận Buồm Xuôi Gió">Thuận Buồm Xuôi Gió</button>
+              <button class="filter-btn" data-filter="theme" data-value="Mã Đáo Thành Công">Mã Đáo Thành Công</button>
+              <button class="filter-btn" data-filter="theme" data-value="Phật Giáo">Phật Giáo</button>
+              <button class="filter-btn" data-filter="theme" data-value="Công Giáo">Công Giáo</button>
+              <button class="filter-btn" data-filter="theme" data-value="Tài Lộc">Tài Lộc</button>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="filter-label">Ngành nghề</div>
+            <div id="filterIndustry">
+              <button class="filter-btn active" data-filter="industry" data-value="all">Tất cả</button>
+              <button class="filter-btn" data-filter="industry" data-value="Sơn & Chống Thấm">Sơn</button>
+              <button class="filter-btn" data-filter="industry" data-value="VLXD">VLXD</button>
+              <button class="filter-btn" data-filter="industry" data-value="Nông Nghiệp">Nông nghiệp</button>
+              <button class="filter-btn" data-filter="industry" data-value="Gas">Gas</button>
+              <button class="filter-btn" data-filter="industry" data-value="Nha Khoa">Nha khoa</button>
+              <button class="filter-btn" data-filter="industry" data-value="Thủy Sản">Thủy sản</button>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-2">
+            <div class="filter-label">Sắp xếp</div>
+            <div id="filterSort">
+              <button class="filter-btn active" data-filter="sort" data-value="bestseller">Best seller</button>
+              <button class="filter-btn" data-filter="sort" data-value="newest">Mới nhất</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+      <div class="no-results" id="noResults">
+        <h4 style="color:var(--ruby);font-family:var(--font-display)">Không tìm thấy mẫu phù hợp</h4>
+        <p class="text-muted">Thử bộ lọc khác hoặc liên hệ Zalo để đặt thiết kế riêng theo ngành.</p>
+        <a class="btn-gold mt-3" href="#" id="noResultZalo">💬 Liên hệ Zalo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDY -->
+  <section class="case-section" id="case">
+    <div class="container position-relative">
+      <div class="text-center mb-5 fade-up">
+        <h2 class="section-title">ĐÃ ĐỒNG HÀNH CÙNG NHIỀU NGÀNH NGHỀ</h2>
+        <div class="gold-divider"><span>✦</span></div>
+        <p class="section-sub">Từ nhà phân phối sơn, VLXD đến thủy sản, nha khoa — GƯƠNG XUÂN hiểu từng ngành</p>
+      </div>
+      <div class="row g-4 fade-up">
+        <div class="col-6 col-md-3"><div class="stat-box"><div class="stat-num" data-count="800">0</div><div class="stat-txt">Doanh nghiệp đặt hàng</div></div></div>
+        <div class="col-6 col-md-3"><div class="stat-box"><div class="stat-num" data-count="120">0</div><div class="stat-txt">Mẫu thiết kế theo ngành</div></div></div>
+        <div class="col-6 col-md-3"><div class="stat-box"><div class="stat-num" data-count="250000">0</div><div class="stat-txt">Lịch giao hàng/năm</div></div></div>
+        <div class="col-6 col-md-3"><div class="stat-box"><div class="stat-num" data-count="12">0</div><div class="stat-txt">Năm kinh nghiệm</div></div></div>
+      </div>
+      <div class="industry-tags fade-up">
+        <span class="industry-tag">Sơn & Chống Thấm</span>
+        <span class="industry-tag">VLXD</span>
+        <span class="industry-tag">Nông Nghiệp</span>
+        <span class="industry-tag">Gas</span>
+        <span class="industry-tag">Chăn Nuôi</span>
+        <span class="industry-tag">Thủy Sản</span>
+        <span class="industry-tag">Nha Khoa</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATALOG -->
+  <section class="catalog-section" id="catalog">
+    <div class="container">
+      <div class="catalog-card fade-up">
+        <h3>Catalog Lịch Tết 2027</h3>
+        <p>Xem toàn bộ bộ sưu tập lịch gỗ tráng gương — mẫu theo ngành, kích thước và chủ đề. Thay thế gửi ảnh qua Drive/Zalo.</p>
+        <div class="catalog-btns">
+          <a class="btn-gold" href="#showroom">XEM CATALOG ONLINE</a>
+          <a class="btn-outline-gold" href="https://zalo.me/0796537589" target="_blank" rel="noopener">TẢI CATALOG PDF</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <h2 class="section-title">Câu Hỏi Thường Gặp</h2>
+        <div class="gold-divider"><span>✦</span></div>
+      </div>
+      <div class="row justify-content-center fade-up">
+        <div class="col-lg-8">
+          <div class="accordion accordion-gx" id="faqAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#fq1">Đặt tối thiểu bao nhiêu bộ?</button></h2>
+              <div id="fq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">MOQ từ 30–50 bộ tùy mẫu. Đơn 100–200 bộ và 500–1000 bộ được chiết khấu sỉ cao hơn. Liên hệ Zalo để nhận bảng giá theo số lượng.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq2">Thời gian sản xuất bao lâu?</button></h2>
+              <div id="fq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">Thiết kế mẫu digital: 1–2 ngày. Sản xuất: 5–12 ngày tùy số lượng. Giao hàng toàn quốc 2–5 ngày. Nên đặt sớm trước Tết.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq3">Có thiết kế riêng theo ngành không?</button></h2>
+              <div id="fq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">Có — chúng tôi có mẫu thiết kế riêng cho sơn, VLXD, nông nghiệp, gas, thủy sản, nha khoa và nhiều ngành khác. Thiết kế logo & thông tin in miễn phí.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq4">Khác biệt 35×55 và 40×60?</button></h2>
+              <div id="fq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">35×55cm (2 khánh rời): linh hoạt, phù hợp quà tặng số lượng lớn. 40×60cm (1 khánh liền): sang trọng, treo văn phòng, showroom.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq5">Màu in nhũ vàng, bạc, ruby có bền không?</button></h2>
+              <div id="fq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">In UV mực Mỹ phủ bóng gương Ceramic — độ bền màu 5+ năm, không phai, hiệu ứng nhũ vàng/bạc/ruby sắc nét như in thật.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="lienhe">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <a href="#" class="footer-brand d-block mb-2">GƯƠNG XUÂN</a>
+          <p style="font-size:0.85rem">Xưởng Lịch Tết 2027 — Cá Nhân Hóa Thương Hiệu Trên Từng Tấm Lịch Tết. Lịch gỗ tráng gương cao cấp cho doanh nghiệp & nhà phân phối.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Liên Hệ</h5>
+          <p style="font-size:0.85rem;margin-bottom:6px">📞 Hotline: <a href="tel:0796537589">0796 537 589</a></p>
+          <p style="font-size:0.85rem;margin-bottom:6px">💬 <a href="https://zalo.me/0796537589" target="_blank" rel="noopener">Chat Zalo ngay</a></p>
+          <p style="font-size:0.85rem">🚚 Giao hàng toàn quốc</p>
+        </div>
+        <div class="col-md-3">
+          <h5>Liên Kết</h5>
+          <p style="font-size:0.85rem;margin-bottom:4px"><a href="#showroom">Bộ Sưu Tập</a></p>
+          <p style="font-size:0.85rem;margin-bottom:4px"><a href="#catalog">Catalog</a></p>
+          <p style="font-size:0.85rem"><a href="#faq">FAQ</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 GƯƠNG XUÂN — Xưởng Lịch Tết 2027. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Floating Zalo + Sticky bar mobile -->
+  <a class="float-zalo" href="https://zalo.me/0796537589" target="_blank" rel="noopener" aria-label="Chat Zalo" id="floatZalo">
+    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 5.82 2 10.5c0 2.58 1.46 4.88 3.74 6.33L5 22l4.5-2.2c.78.12 1.58.18 2.5.18 5.52 0 10-3.82 10-8.5S17.52 2 12 2z"/></svg>
+  </a>
+  <div class="sticky-bar" id="stickyBar">
+    <a class="btn-gold" href="#" id="stickyZalo">💬 NHẬN BÁO GIÁ QUA ZALO</a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    /* ========== PRODUCT DATA — Chỉ sửa mảng này ========== */
+    const products = [
+      { ma:"LG-SON-001", ten:"Mã Đáo Thành Công — Sơn", loai:"40x60", chude:"Mã Đáo Thành Công", nganh:"Sơn & Chống Thấm", anh:"https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=500&h=667&fit=crop&q=80", mota:"Mẫu 1 khánh liền 40×60 — chủ đề thành công, phù hợp nhà phân phối sơn.", bestSeller:true },
+      { ma:"LG-SON-002", ten:"Phúc Lộc Thọ — Sơn", loai:"35x55", chude:"Phúc Lộc Thọ", nganh:"Sơn & Chống Thấm", anh:"https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=500&h=667&fit=crop&q=80", mota:"Mẫu 2 khánh rời 35×55 — sang trọng cho đại lý sơn & chống thấm.", bestSeller:false },
+      { ma:"LG-VLXD-003", ten:"Thuận Buồm Xuôi Gió — VLXD", loai:"40x60", chude:"Thuận Buồm Xuôi Gió", nganh:"VLXD", anh:"https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=500&h=667&fit=crop&q=80", mota:"Thiết kế dành cho cửa hàng vật liệu xây dựng, kho bãi VLXD.", bestSeller:true },
+      { ma:"LG-VLXD-004", ten:"Tài Lộc — VLXD", loai:"35x55", chude:"Tài Lộc", nganh:"VLXD", anh:"https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=500&h=667&fit=crop&q=80", mota:"Chủ đề tài lộc, phù hợp quà tặng khách hàng xây dựng.", bestSeller:false },
+      { ma:"LG-NN-005", ten:"Phúc Lộc Thọ — Nông Nghiệp", loai:"40x60", chude:"Phúc Lộc Thọ", nganh:"Nông Nghiệp", anh:"https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=500&h=667&fit=crop&q=80", mota:"Mẫu lịch cho đại lý phân bón, thuốc BVTV, nông sản.", bestSeller:true },
+      { ma:"LG-TS-006", ten:"Thuận Buồm — Thủy Sản", loai:"35x55", chude:"Thuận Buồm Xuôi Gió", nganh:"Thủy Sản", anh:"https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=500&h=667&fit=crop&q=80", mota:"Thiết kế biển xanh, phù hợp nhà máy & phân phối thủy sản.", bestSeller:false },
+      { ma:"LG-GAS-007", ten:"Mã Đáo Thành Công — Gas", loai:"40x60", chude:"Mã Đáo Thành Công", nganh:"Gas", anh:"https://images.unsplash.com/photo-1473177107870-1d1c2f1f9f9e?w=500&h=667&fit=crop&q=80", mota:"Mẫu lịch cho đại lý gas, trạm gas toàn quốc.", bestSeller:true },
+      { ma:"LG-CN-008", ten:"Tài Lộc — Chăn Nuôi", loai:"35x55", chude:"Tài Lộc", nganh:"Thức Ăn Chăn Nuôi", anh:"https://images.unsplash.com/photo-1500595046743-b598b898b9b9?w=500&h=667&fit=crop&q=80", mota:"Dành cho nhà phân phối thức ăn chăn nuôi, thuốc thú y.", bestSeller:false },
+      { ma:"LG-GAO-009", ten:"Phúc Lộc Thọ — Gạo", loai:"40x60", chude:"Phúc Lộc Thọ", nganh:"Gạo", anh:"https://images.unsplash.com/photo-1586201375761-83865001e31c?w=500&h=667&fit=crop&q=80", mota:"Chủ đề lúa vàng, phù hợp xưởng xay, đại lý gạo.", bestSeller:true },
+      { ma:"LG-OTO-010", ten:"Mã Đáo — Phụ Tùng Ô Tô", loai:"35x55", chude:"Mã Đáo Thành Công", nganh:"Phụ Tùng Ô Tô", anh:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=500&h=667&fit=crop&q=80", mota:"Thiết kế hiện đại cho garage, đại lý phụ tùng ô tô.", bestSeller:false },
+      { ma:"LG-NK-011", ten:"Phật Giáo — Nha Khoa", loai:"40x60", chude:"Phật Giáo", nganh:"Nha Khoa", anh:"https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=500&h=667&fit=crop&q=80", mota:"Trang nhã, thanh tịnh — quà tặng khách hàng phòng khám nha.", bestSeller:true },
+      { ma:"LG-CT-012", ten:"Công Giáo — Nhà Phân Phối", loai:"35x55", chude:"Công Giáo", nganh:"Công Ty / Nhà Phân Phối", anh:"https://images.unsplash.com/photo-1607083206869-4c7672f72d8a?w=500&h=667&fit=crop&q=80", mota:"Mẫu đa ngành, phù hợp công ty & nhà phân phối tổng hợp.", bestSeller:false }
+    ];
+
+    const ZALO_PHONE = '0796537589';
+    const INK_LABELS = { gold:'Nhũ vàng', silver:'Nhũ bạc', ruby:'Ruby đỏ' };
+
+    const state = {
+      company: '', address: '', phone: '',
+      ink: 'gold', font: 'luxury',
+      size: 'all', theme: 'all', industry: 'all', sort: 'bestseller'
+    };
+
+    const $ = id => document.getElementById(id);
+    const grid = $('productGrid');
+    const noResults = $('noResults');
+
+    function escapeHtml(s) {
+      const d = document.createElement('div');
+      d.textContent = s;
+      return d.innerHTML;
+    }
+
+    function buildZaloUrl(ma) {
+      const msg = `Em muốn báo giá mẫu ${ma}\n\nThông tin in:\nTên công ty:\n${state.company || '(chưa nhập)'}\n\nĐịa chỉ:\n${state.address || '(chưa nhập)'}\n\nSĐT:\n${state.phone || '(chưa nhập)'}\n\nMàu in:\n${INK_LABELS[state.ink]}`;
+      return `https://zalo.me/${ZALO_PHONE}?text=${encodeURIComponent(msg)}`;
+    }
+
+    function overlayClasses() {
+      const has = state.company.trim() || state.address.trim() || state.phone.trim();
+      return `${has ? '' : 'empty'} ink-${state.ink} font-${state.font}`;
+    }
+
+    function updateAllOverlays() {
+      document.querySelectorAll('[data-overlay]').forEach(el => {
+        el.className = `preview-overlay ${overlayClasses()}`;
+        el.querySelector('.ov-name').textContent = state.company;
+        const addr = el.querySelector('.ov-addr');
+        const ph = el.querySelector('.ov-phone');
+        if (addr) addr.textContent = state.address;
+        if (ph) ph.textContent = state.phone;
+      });
+      document.querySelectorAll('.product-card .btn-zalo').forEach((a, i) => {
+        const ma = a.closest('.product-card')?.dataset.ma;
+        if (ma) a.href = buildZaloUrl(ma);
+      });
+      $('stickyZalo').href = buildZaloUrl('tổng hợp');
+    }
+
+    function getFiltered() {
+      let list = products.filter(p => {
+        if (state.size !== 'all' && p.loai !== state.size) return false;
+        if (state.theme !== 'all' && p.chude !== state.theme) return false;
+        if (state.industry !== 'all' && p.nganh !== state.industry) return false;
+        return true;
+      });
+      if (state.sort === 'bestseller') list.sort((a,b) => (b.bestSeller?1:0) - (a.bestSeller?1:0));
+      else list = [...list].reverse();
+      return list;
+    }
+
+    function sizeLabel(loai) {
+      return loai === '40x60' ? '40×60 cm' : '35×55 cm';
+    }
+
+    function renderProducts() {
+      const list = getFiltered();
+      if (!list.length) {
+        grid.innerHTML = '';
+        noResults.classList.add('show');
+        $('noResultZalo').href = buildZaloUrl('tùy chỉnh');
+        return;
+      }
+      noResults.classList.remove('show');
+
+      grid.innerHTML = list.map((p, i) => `
+        <article class="product-card fade-up visible" data-ma="${p.ma}" style="transition-delay:${i*0.05}s">
+          <div class="product-img-wrap">
+            <img src="${p.anh}" alt="${escapeHtml(p.ten)}" loading="lazy">
+            ${p.bestSeller ? '<span class="best-tag">BEST SELLER</span>' : ''}
+            <span class="size-tag">${sizeLabel(p.loai)}</span>
+            <div class="mirror-shine"></div>
+            <div class="preview-overlay ${overlayClasses()}" data-overlay>
+              <div class="ov-name">${escapeHtml(state.company)}</div>
+              <div class="ov-addr">${escapeHtml(state.address)}</div>
+              <div class="ov-phone">${escapeHtml(state.phone)}</div>
+            </div>
+          </div>
+          <div class="product-body">
+            <div class="product-code">${p.ma}</div>
+            <h3 class="product-title">${escapeHtml(p.ten)}</h3>
+            <p class="product-desc">${escapeHtml(p.mota)}</p>
+            <div class="badge-row">
+              <span class="badge-pill">${p.loai}</span>
+              <span class="badge-pill">${p.chude}</span>
+              <span class="badge-pill badge-industry">${p.nganh}</span>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="btn btn-try btn-try-sample" data-img="${p.anh}">THỬ TÊN TRÊN MẪU</button>
+              <a class="btn btn-zalo" href="${buildZaloUrl(p.ma)}" target="_blank" rel="noopener">💬 NHẬN BÁO GIÁ</a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      document.querySelectorAll('.btn-try-sample').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const img = $('heroCalendar').querySelector('img');
+          img.src = btn.dataset.img;
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          $('inputCompany').focus();
+        });
+      });
+    }
+
+    function applyFilter(type, value, btn) {
+      document.querySelectorAll(`.filter-btn[data-filter="${type}"]`).forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      state[type === 'theme' ? 'theme' : type === 'size' ? 'size' : type === 'industry' ? 'industry' : 'sort'] = value;
+
+      grid.querySelectorAll('.product-card').forEach(c => c.classList.add('filtering'));
+      setTimeout(renderProducts, 280);
+    }
+
+    function initFilters() {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => applyFilter(btn.dataset.filter, btn.dataset.value, btn));
+      });
+    }
+
+    function initIndustryCards() {
+      document.querySelectorAll('.industry-card').forEach(card => {
+        card.addEventListener('click', () => {
+          document.querySelectorAll('.industry-card').forEach(c => c.classList.remove('active'));
+          card.classList.add('active');
+          const val = card.dataset.industry;
+          state.industry = val;
+          document.querySelectorAll('.filter-btn[data-filter="industry"]').forEach(b => {
+            b.classList.toggle('active', b.dataset.value === val);
+          });
+          grid.querySelectorAll('.product-card').forEach(c => c.classList.add('filtering'));
+          setTimeout(renderProducts, 280);
+          document.getElementById('showroom').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+      document.querySelector('.industry-card[data-industry="all"]').classList.add('active');
+    }
+
+    function initPreviewForm() {
+      ['inputCompany','inputAddress','inputPhone'].forEach(id => {
+        $(id).addEventListener('input', e => {
+          state[id === 'inputCompany' ? 'company' : id === 'inputAddress' ? 'address' : 'phone'] = e.target.value;
+          updateAllOverlays();
+        });
+      });
+
+      document.querySelectorAll('#inkOptions .option-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#inkOptions .option-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          state.ink = btn.dataset.ink;
+          updateAllOverlays();
+        });
+      });
+
+      document.querySelectorAll('#fontOptions .option-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#fontOptions .option-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          state.font = btn.dataset.font;
+          updateAllOverlays();
+        });
+      });
+    }
+
+    function initParticles() {
+      const wrap = $('particles');
+      for (let i = 0; i < 18; i++) {
+        const p = document.createElement('div');
+        p.className = 'particle';
+        p.style.left = Math.random() * 100 + '%';
+        p.style.animationDelay = Math.random() * 12 + 's';
+        p.style.animationDuration = (10 + Math.random() * 8) + 's';
+        wrap.appendChild(p);
+      }
+    }
+
+    function initScroll() {
+      const nav = $('mainNav');
+      const sticky = $('stickyBar');
+      window.addEventListener('scroll', () => {
+        nav.classList.toggle('scrolled', scrollY > 40);
+        sticky.classList.toggle('show', scrollY > 500);
+      }, { passive: true });
+
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+      }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+      document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+    }
+
+    function initCounters() {
+      let done = false;
+      const obs = new IntersectionObserver(entries => {
+        if (!entries[0].isIntersecting || done) return;
+        done = true;
+        document.querySelectorAll('.stat-num').forEach(el => {
+          const target = +el.dataset.count;
+          const start = performance.now();
+          const dur = 2000;
+          function tick(now) {
+            const t = Math.min((now - start) / dur, 1);
+            const v = Math.floor((1 - Math.pow(1 - t, 3)) * target);
+            el.textContent = (v >= 1000 ? v.toLocaleString('vi-VN') : v) + '+';
+            if (t < 1) requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+        });
+      }, { threshold: 0.3 });
+      const sec = document.querySelector('.case-section');
+      if (sec) obs.observe(sec);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderProducts();
+      initFilters();
+      initIndustryCards();
+      initPreviewForm();
+      initParticles();
+      initScroll();
+      initCounters();
+      $('floatZalo').href = buildZaloUrl('tổng hợp');
+      updateAllOverlays();
+    });
+  </script>
+</body>
+</html>
